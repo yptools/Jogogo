@@ -127,7 +127,7 @@ function playVideo(file,title,onEnd){
   $("openLetter").hidden=true;
   $("collectButton").hidden=true;
   $("videoHint").textContent="请欣赏这段小故事 💛";
-  v.onended=null; v.pause(); v.src="assets/"+file; v.load();
+  v.onended=null; v.pause(); v.src=file; v.load();
   v.onended=onEnd;
   show("videoScreen");
   const p=v.play(); if(p) p.catch(()=>{$("videoHint").textContent="点击播放，开始这段小故事。";});
@@ -145,7 +145,7 @@ function enterZoo(){
 }
 function openLetterVideo(){
   const v=$("letterVideo");
-  v.pause(); v.src="assets/letter-1.mp4"; v.load();
+  v.pause(); v.src="letter-1.mp4"; v.load();
   $("letterCollect").hidden=true;
   v.onended=()=>{$("letterCollect").hidden=false;};
   show("letterScreen");
@@ -179,7 +179,7 @@ function enterObservatory(){
 function playFinalScene(){
   show("finalScreen");
   const v=$("finalVideo");
-  v.pause(); v.src="assets/scene-3.mp4"; v.load();
+  v.pause(); v.src="scene-3.mp4"; v.load();
   $("finalMessage").hidden=true; $("finishButton").hidden=true;
   v.onended=()=>{
     $("finalMessage").hidden=false;
