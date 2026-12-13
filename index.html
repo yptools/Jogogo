@@ -127,7 +127,10 @@ function playVideo(file,title,onEnd){
   $("openLetter").hidden=true;
   $("collectButton").hidden=true;
   $("videoHint").textContent="请欣赏这段小故事 💛";
-  v.onended=null; v.pause(); v.src=file; v.load();
+v.onended=null;
+v.pause();
+v.src=new URL(file, document.baseURI).href;
+v.load();
   v.onended=onEnd;
   show("videoScreen");
   const p=v.play(); if(p) p.catch(()=>{$("videoHint").textContent="点击播放，开始这段小故事。";});
