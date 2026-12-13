@@ -46,7 +46,7 @@ button{font:inherit;cursor:pointer;border:0}
 <div id="app">
   <section id="mapScreen" class="screen active" aria-label="梦幻小岛地图">
     <div class="map-wrap">
-      <img src="assets/map.webp" alt="Jo 的小小冒险之旅地图">
+      <img src="map.webp" alt="Jo 的小小冒险之旅地图">
       <div class="map-intro" id="mapIntro">欢迎来到梦幻小岛！<small>我们先探探动物园吧！🦒</small></div>
       <button class="hotspot zoo" aria-label="进入动物园" onclick="enterZoo()"></button>
       <button class="hotspot ocean" aria-label="进入海洋馆" onclick="enterOcean()"></button>
@@ -58,7 +58,7 @@ button{font:inherit;cursor:pointer;border:0}
 
   <section id="videoScreen" class="screen scene-screen">
     <div class="scene-title" id="sceneTitle"></div>
-    <div class="media-frame"><video id="storyVideo" playsinline controls></video><img id="scene1Still" src="assets/scene-1-last-frame.jpg" alt="长颈鹿递出信件的最后画面" hidden></div>
+    <div class="media-frame"><video id="storyVideo" playsinline controls></video><img id="scene1Still" src="scene-1-last-frame.jpg" alt="长颈鹿递出信件的最后画面" hidden></div>
     <p class="hint" id="videoHint">请欣赏这段小故事 💛</p>
     <button id="openLetter" class="action" hidden onclick="openLetterVideo()">点击打开 💌</button>
     <button id="collectButton" class="action" hidden onclick="collectCurrentStar()">收下小星星 ⭐</button>
@@ -79,7 +79,7 @@ button{font:inherit;cursor:pointer;border:0}
 
   <section id="observatoryScreen" class="screen scene-screen">
     <h2 class="scene-title">观星台 Observatory 🌌</h2>
-    <div class="media-frame"><img class="console-img" src="assets/observatory-console.png" alt="观星台操控台，两颗星星等待放入"></div>
+    <div class="media-frame"><img class="console-img" src="observatory-console.png" alt="观星台操控台，两颗星星等待放入"></div>
     <p class="hint">把之前收集到的两颗小星星，放进星空的空位吧！</p>
     <button id="continueObservatory" class="action" onclick="playFinalScene()">点击继续 ✨</button>
   </section>
